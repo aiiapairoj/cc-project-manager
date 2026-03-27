@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Prompt', sans-serif;
+  background: #08080d;
+  color: #e8e4df;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(245,158,11,0.1); border-radius: 2px; }
+
+input:focus, textarea:focus, select:focus {
+  border-color: rgba(245,158,11,0.4) !important;
+  outline: none;
+}
+
+@keyframes ti { from { transform: translateY(12px) scale(0.97); opacity: 0; } }
+@keyframes fu { from { transform: translateY(8px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+@keyframes mi { from { transform: scale(0.97); opacity: 0; } }
